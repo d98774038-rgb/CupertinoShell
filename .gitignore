@@ -1,0 +1,5 @@
+cupertino-setup
+cupertinoshell
+*.o
+*.png
+!boot/out/*.png

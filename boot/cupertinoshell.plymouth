@@ -1,0 +1,8 @@
+[Plymouth Theme]
+Name=CupertinoShell Boot
+Description=macOS-style boot screen with era switching
+ModuleName=script
+
+[script]
+ImageDir=/usr/share/plymouth/themes/cupertinoshell
+ScriptFile=/usr/share/plymouth/themes/cupertinoshell/cupertinoshell.script
